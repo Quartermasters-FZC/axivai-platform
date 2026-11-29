@@ -5,8 +5,8 @@ kind: Data report
 summary: AB 579 makes every new California school bus zero-emission from 2035. Fleet data, ZESBI, HVIP and EPA funding, utility make-ready and PG&E grid waits.
 lead: From 1 January 2035, every school bus a California district, county office or charter school buys or contracts must be zero-emission where feasible. About 2,265 electric school buses run in the state today, more than anywhere else in the US. PG&E's EV charging hookups now take 560 days end to end on average, and a circuit upgrade alone averages 950 days.
 keywords: california electric school bus mandate, ab 579, california zero emission school bus 2035, zesbi, hvip school bus, electric school bus california, pg&e rule 29 energization, school bus depot charging california
-date: 1 November 2026
-isoDate: 2026-11-01
+date: 29 November 2026
+isoDate: 2026-11-29
 ---
 California has more electric school buses than any other state and a law that ends new diesel and gasoline bus purchases in 2035. It has spent more than $1.3 billion in state incentives to get there. Its weak point is power: a district can get a bus in months, but a PG&E circuit upgrade averages two and a half years. This page sets out the mandate, the fleet, the money, the utility programs, and the grid timelines a district should plan around.
 
@@ -60,7 +60,7 @@ California pays for buses through CARB and for chargers through the CEC, with fe
 | Proposition 98 earmark (2022 budget) | $1.5B | 2022 | Zero-emission buses for LEAs |
 | SB 114 (2023) revision | $500M in 2023–24: $375M to CARB for buses, $125M to CEC for charging | 2023–24; intent to repeat in 2024–25 and 2025–26 | Funds ZESBI |
 | ZESBI (Zero-Emission School Bus and Infrastructure) | $500M awarded to 133 LEAs for 1,000 buses | Awarded 23 April 2025 | Up to $375,000 per bus and up to $95,000 per bus for charging |
-| ZESBI top-up | $15M from the FY 2026–27 budget | August 2026 | ZESBI shown as closed; a reopening is announced but undated |
+| ZESBI second solicitation | At least $55M announced | Opened November 17, 2026; first come, first served | Zero-emission school buses and supporting charging infrastructure for eligible local educational agencies |
 | HVIP (Clean Truck and Bus Vouchers) | 726 school bus vouchers worth $134.1M | 9 Sept 2025 – July 2026 | Point-of-sale discounts on zero-emission buses |
 | EPA Clean School Bus, 2022 rebates | $68.2M, 177 buses, 21 districts and schools | October 2022 | Bus replacement and chargers |
 | EPA Clean School Bus, 2023 grants | $88.0M, 234 buses, 5 applicants serving 8 districts | January 2024 | Bus replacement and chargers |
@@ -68,7 +68,8 @@ California pays for buses through CARB and for chargers through the CEC, with fe
 
 Points that matter for planning:
 
-- **Demand outran ZESBI.** Applications sought about $690 million against $500 million available. Only $500 million of the $1.5 billion earmark has gone out as ZESBI grants, and the next state round has $15 million so far.
+- **ZESBI reopened.** First-round requests totaled about $690 million against $500 million available. The California Energy Commission [announced at least $55 million for the second round](https://www.energy.ca.gov/solicitations/2026-11/zero-emission-school-bus-and-infrastructure-zesbi-incentive-project-second). The [program administrator](https://californiazesbi.org/) was accepting applications as of November 29, 2026. Check the administrator for current status; the announced amount is not the remaining balance.
+- **Temporary charging can supplement permanent chargers.** A district may use the infrastructure incentive for a zero-emission mobile charger if it documents the need, such as a utility delay, and confirms its permanent chargers and installation are fully funded. [The infrastructure rules](https://californiazesbi.org/applicants/eligible-costs/) exclude monthly service fees. Confirm the exact equipment and costs with the program administrator before relying on the incentive.
 - **HVIP is where school bus money moved in 2025–26.** School buses took 726 of 3,634 HVIP vouchers in the 11 months after the program reopened, second only to heavy-duty trucks by dollars. Only one of those used the Public School Bus Set-Aside.
 - **The CEC program showed what buses cost.** Its 2019 contract prices ran from $271,389 for a Type A bus to $339,370 for a Type D with a wheelchair lift. Deliveries reached 139 buses by the end of 2021, and 39 districts had finished charging installs.
 - **Federal money is on hold.** EPA's three rounds above brought about $247 million to California for roughly 790 buses. In February 2026, EPA said it is "actively reviewing and revamping" the Clean School Bus Program. Its request for information closed on 6 April 2026, with a new round promised later in 2026 and no date set.
@@ -124,7 +125,7 @@ For a school district, this sets the planning window. A bus ordered today can ar
 ## The main barriers
 
 1. **Power arrives after the buses.** PG&E's 560-day end-to-end average and 950-day circuit average are longer than a typical bus order. AB 579's extension test covers terrain and routes, not grid delay, so a slow hookup doesn't buy a district more time after 2035.
-2. **Funding has narrowed.** ZESBI is closed with $15 million queued, PG&E's EV Fleet program is full, EPA's program is being redesigned, and PG&E's SB 410 energization funding ends in 2026. Districts that missed the 2025 rounds face a thinner stack.
+2. **Funding is uneven.** ZESBI reopened November 17, 2026, on a first-come, first-served basis. PG&E's EV Fleet program is full, EPA's program is being redesigned, and PG&E's SB 410 energization funding ends in 2026. Districts should check which programs are accepting applications before budgeting.
 3. **The scale gap.** About 2,265 electric buses run today against a fleet of about 20,000, with over 4,000 buses more than 20 years old. At about $400,000 a bus, the state's own analysis prices the publicly owned fleet alone at $5.5–6 billion before chargers.
 4. **Contracted service.** AB 579 covers contracted buses. Advanced Energy United told the Legislature that 30% of LEAs contract out transportation and were shut out of ZESBI because they don't own buses. The longer 15- and 20-year contract terms help, but operators still need depots with power.
 5. **Rural routes and terrain.** Battery-electric school buses have ranges of 75–210 miles, depending on climate, terrain and driving (WRI, cited by the Assembly). Long routes and mountain grades are why the law has its frontier-district extensions, and why districts like Modoc have declined grants.
@@ -147,6 +148,8 @@ The gap in California is time: buses can arrive within a year, while a PG&E circ
 - [California Energy Commission, School Bus Replacement Program presentation, 23 March 2022](https://www.energy.ca.gov/sites/default/files/2022-03/School_Bus_COB_Presentation_2022_ADA.pdf)
 - [California Energy Commission, CEC-funded school buses dashboard, 2025](https://www.energy.ca.gov/node/2929)
 - [California ZESBI program site](https://californiazesbi.org/)
+- [California Energy Commission: ZESBI second solicitation](https://www.energy.ca.gov/solicitations/2026-11/zero-emission-school-bus-and-infrastructure-zesbi-incentive-project-second)
+- [ZESBI: eligible infrastructure and program costs](https://californiazesbi.org/applicants/eligible-costs/)
 - [CARB, HVIP FY 2026–27 implementation workgroup slides, 19 August 2026](https://ww2.arb.ca.gov/sites/default/files/2026-08/SlideDeck_8.19.26HVIPWG.pdf)
 - [CBS News Bay Area, EPA awards $1 billion for clean school buses; California districts getting $68.2 million, 26 October 2022](https://www.cbsnews.com/sanfrancisco/news/clean-school-buses-epa-one-billion-grants-california/)
 - [EPA, Nearly $90 million across California for clean school buses, 8 January 2024](https://19january2025snapshot.epa.gov/newsreleases/biden-harris-administration-announces-nearly-90-million-across-california-clean-school)
